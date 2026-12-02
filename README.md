@@ -1,4 +1,4 @@
-# AA — build the Android APK
+# Spendy — build the Android APK
 
 ## Option A: build in the cloud (no Android Studio needed)
 1. Create a free GitHub account and a new empty repository.
